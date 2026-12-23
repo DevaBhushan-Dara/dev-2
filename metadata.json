@@ -1,0 +1,6 @@
+{
+  "name": "DEV",
+  "description": "Precision AI assistant workspace powered by Google Gemini with real-time streaming, safe Markdown and code rendering, and local thread management.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
